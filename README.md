@@ -1,11 +1,41 @@
-<h1 align="center">Hi 👋, I'm Shubham</h1> <h3 align="center">A passionate software developer from India</h3>
+👋 Hi, I'm Shubham
+Backend Developer | Automation Enthusiast | Exploring Agentic AI
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Shubham18011&label=Profile%20views&color=0e75b6&style=flat" alt="Shubham18011" /> </p>
+I'm a passionate software developer from India who enjoys building scalable backend systems, automating workflows, and exploring intelligent AI-powered solutions.
 
-🔭 I’m currently working on Backend automation
-🌱 I’m currently learning Agentic ai Systems
-<h3 align="left">Connect with me:</h3> <p align="left"> </p>
+🔭 Currently working on Backend Automation
+🌱 Learning Agentic AI Systems & AI Automation
+💡 Interested in Backend Engineering, Distributed Systems & AI
+🎯 Focused on building practical, scalable, and impactful solutions.
+🛠️ Tech Stack & Tools
+Languages
 
-<h3 align="left">Languages and Tools:</h3> <p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/></a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a> <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a> <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a> </p>
+<p> <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript" /> </p>
 
-<p> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Shubham18011&show_icons=true&locale=en&layout=compact" alt="Shubham18011" /> </p>
+Backend & Frameworks
+
+<p> <img src="https://skillicons.dev/icons?i=django,nodejs,express,fastapi" /> </p>
+
+Databases & Data
+
+<p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" /> </p>
+
+DevOps, Cloud & AI
+
+<p> <img src="https://skillicons.dev/icons?i=docker,azure,pytorch,git,github" /> </p>
+
+Frontend
+
+<p> <img src="https://skillicons.dev/icons?i=react,html,css" /> </p>
+
+📊 GitHub Statistics
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Shubham18011&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham18011&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
+
+<p align="center"> <img src="https://streak-stats.demolab.com?user=Shubham18011&theme=tokyonight&hide_border=true" /> </p>
+
+🤝 Let's Connect
+<p align="left"> <a href="https://github.com/Shubham18011"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a> <!-- Add your LinkedIn URL here --> <!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> --> </p>
+
+<p align="center"> <i>"Building today, automating tomorrow, innovating with AI."</i> </p>
+
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=Shubham18011&label=Profile%20Views&color=blueviolet&style=flat" /> </p>
